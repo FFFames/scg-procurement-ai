@@ -1,0 +1,16 @@
+data/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.json
+.env
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.next/
+out/
+build/
+dist/

@@ -1,0 +1,24 @@
+# Phase 1.1: Synthetic Document Generation
+fpdf2>=2.8.0
+Faker>=20.0.0
+pydantic>=2.0.0
+
+# Phase 1.2: Image Degradation Pipeline
+PyMuPDF>=1.24.0
+opencv-python>=4.8.0
+augraphy>=8.2.0
+numpy>=2.0.0
+Pillow>=10.0.0
+
+# Phase 2.1: Document Type Classifier
+# (uses PyMuPDF + OpenCV + Pydantic already listed above)
+
+# Phase 3.1: OCR Pipeline
+paddleocr>=3.0.0
+paddlepaddle>=3.0.0
+
+# Phase 4: Hybrid SKU Search Pipeline
+scikit-learn>=1.4.0
+scipy>=1.12.0
+psycopg2-binary>=2.9.0
+sentence-transformers>=2.5.0
